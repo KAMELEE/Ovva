@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OVA | هندسة الغياب - الأثر الذي يحيا في صمت</title>
+    
+    <!-- الخطوط والمكتبات العالمية -->
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <style>
+        :root {
+            --ova-dark: #1A3C34; 
+            --ova-teal: #62C4B3;  
+            --bg-creme: #FBFBFA;
+            --ova-gold: #C5A059;
+        }
+
+        body {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            background-color: var(--bg-creme);
+            color: var(--ova-dark);
+            margin: 0;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+            line-height: 1.6;
+        }
+
+        /* --- Luxury Minimal Header --- */
+        header {
+            position: fixed; top: 0; width: 100%; z-index: 1000;
+            background: rgba(255, 255, 255, 0);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            padding: 45px 0;
+        }
+        header.scrolled {
+            background: rgba(251, 251, 250, 0.98);
+            backdrop-filter: blur(30px);
+            padding: 18px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.02);
+        }
+
+        /* --- Mega Typography --- */
+        .mega-title {
+            font-size: clamp(3rem, 12vw, 11rem);
+            line-height: 0.85;
+            font-weight: 700;
+            letter-spacing: -0.05em;
+        }
+        .philosophy-text {
+            font-size: clamp(1.5rem, 4vw, 3.5rem);
+            line-height: 1.1;
+            font-weight: 200;
+            color: var(--ova-dark);
+        }
+
+        /* --- Slogan Watermark --- */
+        .watermark {
+            position: absolute; font-size: 18vw; font-weight: 900;
+            color: var(--ova-dark); opacity: 0.012;
+            white-space: nowrap; pointer-events: none; z-index: 0;
+            user-select: none; letter-spacing: -8px;
+        }
+
+        /* --- High-Speed Trust Marquee --- */
+        .marquee { overflow: hidden; white-space: nowrap; padding: 60px 0; background: #fff; }
+        .marquee-content { display: inline-flex; animation: scroll 15s linear infinite; align-items: center; }
+        .marquee-item { margin: 0 60px; opacity: 0.4; filter: grayscale(1); transition: 0.5s; font-size: 1.3rem; font-weight: 700; letter-spacing: 0.1em; }
+        .marquee-item:hover { opacity: 1; filter: grayscale(0); transform: scale(1.05); }
+        @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(100%); } }
+
+        /* --- Custom Section Spacing --- */
+        .section-padding { padding: 160px 24px; position: relative; }
+        @media (min-width: 1024px) { .section-padding { padding: 200px 120px; } }
+
+        /* --- Minimal Icon Boxes --- */
+        .icon-box {
+            padding: 50px; background: white; border-radius: 0;
+            border: 1px solid rgba(0,0,0,0.04); transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .icon-box:hover { background: var(--ova-dark); color: white; transform: translateY(-10px); }
+        .icon-box:hover .minimal-icon { color: var(--ova-teal); }
+
+        .minimal-icon { width: 42px; height: 42px; color: var(--ova-teal); margin-bottom: 30px; stroke-width: 1.2; transition: 0.4s; }
+
+        /* --- Action Button --- */
+        .btn-luxury {
+            background: var(--ova-dark); color: white;
+            padding: 24px 60px; border-radius: 0; font-size: 12px; font-weight: 700;
+            letter-spacing: 3px; text-transform: uppercase; transition: 0.5s;
+            display: inline-block; position: relative; overflow: hidden;
+        }
+        .btn-luxury:hover { background: #000; transform: scale(1.02); }
+
+        /* --- Responsive Table --- */
+        .table-wrap { overflow-x: auto; border-radius: 0; background: white; }
+        .data-table { width: 100%; min-width: 800px; }
+        .data-table th { padding: 25px; text-align: right; font-size: 10px; color: #999; text-transform: uppercase; letter-spacing: 2px; border-bottom: 1px solid #f0f0f0; }
+        .data-table td { padding: 30px 25px; border-bottom: 1px solid #f9f9f9; font-size: 15px; font-weight: 400; }
+    </style>
+</head>
+<body>
+
+    <!-- Header (Iconic Simplicity) -->
+    <header id="main-header">
+        <div class="container mx-auto flex justify-center px-6">
+            <a href="https://ova.eco" class="transition-all duration-700 hover:scale-105">
+                <img src="https://i.ibb.co/8DQRZjc4/Add-a-heading-20260129-214744-0000.png" alt="OVA" class="h-10 lg:h-16">
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero: The Statement -->
+    <section class="min-h-screen flex items-center relative overflow-hidden bg-white pt-24">
+        <div class="watermark" style="top: 10%; right: -5%;">#ImNotPlastic</div>
+        <div class="container mx-auto px-6 z-10">
+            <div class="max-w-7xl mx-auto">
+                <span class="text-teal-600 font-bold tracking-[0.8em] text-[10px] uppercase mb-12 block" data-aos="fade-up">The Saudi Legacy of Obsolescence</span>
+                <h1 class="mega-title" data-aos="fade-up" data-aos-delay="200">
+                    أثرٌ يحيا،<br><span class="text-teal-500 italic font-extralight opacity-60">بصمتٍ يرحل.</span>
+                </h1>
+                <div class="grid lg:grid-cols-2 gap-20 mt-20 items-end">
+                    <p class="text-xl lg:text-3xl font-light text-gray-400 leading-relaxed" data-aos="fade-up" data-aos-delay="400">
+                        نحن لا نصنع المواد لنحتل بها الأرض، بل نُهندسها لتذوب في تناغمٍ معها. OVA هي الفلسفة السعودية التي تنهي عصر "البقاء الأبدي" للمخلفات، لتعيد صياغة مفهوم النقاء في عالمٍ مثقلٍ بالبلاستيك.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-8 lg:justify-end" data-aos="fade-up" data-aos-delay="600">
+                        <a href="https://ova.eco" target="_blank" class="btn-luxury shadow-2xl">استكشف المتجر الرسمي</a>
+                        <a href="#philosophy" class="text-[11px] font-bold uppercase tracking-[0.3em] border-b border-black pb-1 self-center hover:text-teal-500 hover:border-teal-500 transition">الفلسفة الكاملة</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Marquee: Rapid Authority -->
+    <section class="marquee" dir="ltr">
+        <div class="marquee-content">
+            <div class="marquee-item">RITZ-CARLTON</div>
+            <div class="marquee-item">ST. REGIS</div>
+            <div class="marquee-item">HILTON</div>
+            <div class="marquee-item">RADISSON</div>
+            <div class="marquee-item">MINISTRY OF SPORT</div>
+            <div class="marquee-item">CAMEL STEP</div>
+            <div class="marquee-item">ISO 14001</div>
+            <div class="marquee-item">B-CORP</div>
+            <div class="marquee-item">FSC PAPER</div>
+            <div class="marquee-item">CLIMATE PARTNER</div>
+            <!-- Repeat -->
+            <div class="marquee-item">RITZ-CARLTON</div>
+            <div class="marquee-item">ST. REGIS</div>
+            <div class="marquee-item">HILTON</div>
+            <div class="marquee-item">وزارة الرياضة</div>
+        </div>
+    </section>
+
+    <!-- Section: The Philosophy of Disappearance (The Core) -->
+    <section id="philosophy" class="section-padding bg-white overflow-hidden">
+        <div class="watermark" style="top: 40%; left: -8%;">#ImNotPlastic</div>
+        <div class="container mx-auto">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="philosophy-text mb-24" data-aos="fade-up">
+                    نحن نؤمن أن قمة الابتكار هي قدرة المادة على العودة إلى أصلها دون تركِ "ندبة" واحدة على وجه الكوكب. 
+                    <br><br>
+                    <span class="font-bold text-teal-600">هندسة الغياب بسلام:</span> منتجات OVA ليست مجرد بدائل، بل هي "مواد حية" تعيد تغذية التربة وتذوب في مياهنا كأنها لم تكن، تاركةً خلفها ذِكراً لا ذُخراً من السموم.
+                </h2>
+
+                <div class="grid lg:grid-cols-3 gap-0" data-aos="fade-up">
+                    <div class="icon-box">
+                        <i data-feather="wind" class="minimal-icon"></i>
+                        <h4 class="text-2xl font-bold mb-6">ذكاء الانقضاء</h4>
+                        <p class="text-sm text-gray-400 font-light leading-loose">تحلل منزلي كامل (Home Compostable) في درجة حرارة الغرفة الطبيعية. منتجاتنا لا تحتاج لمقابر صناعية، بل ترحل بسلام في حديقتك.</p>
+                    </div>
+                    <div class="icon-box">
+                        <i data-feather="shield" class="minimal-icon"></i>
+                        <h4 class="text-2xl font-bold mb-6">نقاء المادة</h4>
+                        <p class="text-sm text-gray-400 font-light leading-loose">صفر ميكروبلاستيك. صفر وقود أحفوري. صفر سموم. نحن نحمي مائدتك بقدر ما نحمي المحيطات، عبر هندسة مواد آمنة بيولوجياً.</p>
+                    </div>
+                    <div class="icon-box">
+                        <i data-feather="activity" class="minimal-icon"></i>
+                        <h4 class="text-2xl font-bold mb-6">قوة الحفظ (OTR)</h4>
+                        <p class="text-sm text-gray-400 font-light leading-loose">تكنولوجيا عزل الأكسجين الفائقة تضمن إطالة عمر المنتجات الغذائية والطبية بكفاءة تفوق البلاستيك التقليدي بمرات.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Vision 2030 (Ambition Meets Nature) -->
+    <section class="section-padding bg-stone-50 overflow-hidden">
+        <div class="container mx-auto">
+            <div class="grid lg:grid-cols-2 gap-32 items-center">
+                <div data-aos="fade-right">
+                    <span class="text-teal-600 font-bold tracking-[0.5em] text-[10px] uppercase mb-8 block">Saudi Vision 2030</span>
+                    <h2 class="text-5xl lg:text-8xl font-bold tracking-tighter mb-12">سيادة خضراء، <br>طموحٌ عالمي.</h2>
+                    <p class="text-xl text-gray-400 leading-relaxed font-light mb-12">
+                        كعلامة تجارية سعودية من قلب الرياض، OVA هي جسرنا نحو تحقيق "مبادرة السعودية الخضراء". نحن نوفر للمؤسسات الوطنية القوة التقنية لتوطين الابتكار وتقليل البصمة الكربونية، لنصنع مستقبلاً يليق برؤيتنا العظيمة.
+                    </p>
+                    <div class="flex gap-16">
+                        <div>
+                            <span class="text-5xl font-bold text-green-900 block mb-2">120D</span>
+                            <p class="text-[9px] font-bold text-gray-400 uppercase tracking-widest">متوسط التحلل الحيوي</p>
+                        </div>
+                        <div>
+                            <span class="text-5xl font-bold text-teal-600 block mb-2">0%</span>
+                            <p class="text-[9px] font-bold text-gray-400 uppercase tracking-widest">ندوب كيميائية</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative" data-aos="zoom-out">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80" class="rounded-[80px] shadow-2xl h-[700px] w-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Technical Catalog (Fluid & Minimal) -->
+    <section id="catalog" class="section-padding bg-white">
+        <div class="watermark" style="bottom: 5%; right: -5%;">#ImNotPlastic</div>
+        <div class="container mx-auto">
+            <div class="mb-24 flex flex-col lg:flex-row justify-between items-end gap-10">
+                <h2 class="text-6xl font-bold tracking-tighter uppercase leading-none">The Technical <br><span class="text-teal-500 italic font-extralight">Inventory.</span></h2>
+                <p class="text-gray-400 text-lg font-light lg:max-w-md">بيانات دقيقة مصممة للفنادق والشركات الكبرى التي تضع "الأثر" في قلب عملياتها التشغيلية.</p>
+            </div>
+
+            <div class="table-wrap border border-gray-100" data-aos="fade-up">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>الصنف (Category)</th>
+                            <th>المقاس (Size)</th>
+                            <th>الميكرون (Micron)</th>
+                            <th>الكمية التقريبية / كجم</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td class="font-bold">Shopping Bag (T-Shirt) S</td><td>26/16 x 30cm</td><td>30 mic</td><td>~164 pcs</td></tr>
+                        <tr><td class="font-bold">Shopping Bag (Griphole) M</td><td>25 x 40cm</td><td>40 mic</td><td>~100 pcs</td></tr>
+                        <tr><td class="font-bold">Laundry Bag (Large)</td><td>60 x 80cm</td><td>40 mic</td><td>~20 pcs</td></tr>
+                        <tr><td class="font-bold">Garment Bag (Suit/Dress)</td><td>60 x 100cm</td><td>30 mic</td><td>~21 pcs</td></tr>
+                        <tr><td class="font-bold">Pet Waste Bag</td><td>24/16 x 24cm</td><td>20 mic</td><td>~220 pcs</td></tr>
+                        <tr><td class="font-bold">Aprons (Eco-Disposable)</td><td>40 x 130cm</td><td>40 mic</td><td>~18 pcs</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer: Corporate Authority -->
+    <footer class="bg-[#0A1A16] text-white pt-40 pb-16 px-6 lg:px-20 border-t border-white/5">
+        <div class="container mx-auto">
+            <div class="grid lg:grid-cols-4 gap-32 mb-32 text-center lg:text-right">
+                <div class="col-span-1 lg:col-span-2 flex flex-col items-center lg:items-start">
+                    <img src="https://i.ibb.co/8DQRZjc4/Add-a-heading-20260129-214744-0000.png" alt="OVA" class="h-16 mb-10 brightness-0 invert">
+                    <p class="text-2xl font-extralight text-gray-500 max-w-lg leading-relaxed">
+                        نحن لا نبيع المواد، نحن نبيع "المستقبل". انضم إلينا في رحلة تحويل المملكة إلى عاصمة الاستدامة العالمية.
+                        <br><br><span class="text-teal-700 font-bold uppercase tracking-widest text-xs">OVA — Impact that Lives On.</span>
+                    </p>
+                </div>
+                <div>
+                    <h5 class="text-[10px] font-bold uppercase tracking-[0.5em] mb-12 text-teal-400">Direct Contact</h5>
+                    <div class="space-y-8">
+                        <a href="tel:+966583000068" class="block text-3xl font-bold hover:text-teal-400 transition tracking-tighter">+966 583 000 068</a>
+                        <a href="mailto:info@ovapac.com" class="block text-lg font-light hover:text-teal-400 transition underline underline-offset-8">info@ovapac.com</a>
+                        <p class="text-gray-500 leading-loose text-sm font-light mt-10">برج مزايا، مكتب 901، طريق العليا، الرياض</p>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="text-[10px] font-bold uppercase tracking-[0.5em] mb-12 text-teal-400">Ambition</h5>
+                    <ul class="flex flex-col gap-6 text-[11px] font-bold uppercase tracking-widest text-gray-500">
+                        <li><a href="https://ova.eco" class="hover:text-teal-400">Online Store</a></li>
+                        <li><a href="#catalog" class="hover:text-teal-400">Our Specs</a></li>
+                        <li><a href="#" class="hover:text-teal-400">Saudi Green Initiative</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8 text-[9px] font-bold uppercase tracking-[0.5em] text-gray-600">
+                <div>© 2026 OVAPAC SOLUTIONS. BY GREEN RUYA LLC.</div>
+                <div class="flex gap-10">
+                    <a href="https://ova.eco" class="hover:text-white transition">Instagram</a>
+                    <a href="https://ova.eco" class="hover:text-white transition">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        // Initialize Feather Icons
+        feather.replace();
+        
+        // Initialize AOS with custom easing
+        AOS.init({ duration: 1400, once: true, easing: 'ease-out-expo' });
+
+        // Header Transparency & Shrink Logic
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 80) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
